@@ -1,4 +1,4 @@
-hipchat.com is discontinued.
+hipchat.com is discontinued and currently is a complete mess for new users. Well, what did you expect...
 
 when you have a service with the word 'hip' in it, you of course fully expect this.
 
